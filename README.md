@@ -121,7 +121,7 @@ The top 25 goaltenders are recommended for initial scouting consideration. These
 
 ## Google Colab Notebook
 
-[Open Project in Google Colab](INSERT_COLAB_LINK_HERE)
+[Open Project in Google Colab](https://colab.research.google.com/drive/1KbKz9EKE55CUx1kM-8SHREhvmU1Kaz0P?usp=sharing)
 
 ## How to Run
 
